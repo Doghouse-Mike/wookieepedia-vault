@@ -3,8 +3,9 @@
 An offline [Obsidian](https://obsidian.md/) vault of
 [Wookieepedia](https://starwars.fandom.com), the Star Wars wiki: about 257,000
 articles, built with [fandom2obsidian](https://github.com/Doghouse-Mike/fandom2obsidian).
-A straight copy of the wiki, nothing added. (For planet cheatsheets made from it, see the
-[Kashyyyk vault](https://github.com/Doghouse-Mike/kashyyyk-vault).)
+A straight copy of the wiki, nothing added. Canon only:
+[Wookieepedia Canon vault](https://github.com/Doghouse-Mike/wookieepedia-canon-vault).
+With planet cheatsheets: [Kashyyyk vault](https://github.com/Doghouse-Mike/kashyyyk-vault).
 
 ## What's inside
 
