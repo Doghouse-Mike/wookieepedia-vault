@@ -33,3 +33,6 @@ download state isn't in this repo, so the first run fetches everything).
 
 Text from Wookieepedia, CC BY-SA 3.0. See [LICENSE](LICENSE). Unofficial fan
 archive, not affiliated with Lucasfilm, Disney or Fandom.
+
+
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Doghouse-Mike/wookieepedia-vault)
