@@ -1,3 +1,4 @@
+# Weapons, armour and gear, grouped like the FFG wiki.
 properties:
   weapon_class:
     displayName: Class
@@ -6,7 +7,7 @@ views:
     name: Canon weapons
     filters:
       and:
-        - file.inFolder("Canon/Equipment/Weapons")
+        - 'file.inFolder("Canon/Equipment/Weapons")'
     groupBy:
       property: weapon_class
       direction: ASC
@@ -26,7 +27,7 @@ views:
     name: Legends weapons
     filters:
       and:
-        - file.inFolder("Legends/Equipment/Weapons")
+        - 'file.inFolder("Legends/Equipment/Weapons")'
     groupBy:
       property: weapon_class
       direction: ASC
@@ -46,8 +47,8 @@ views:
     name: Canon armour & clothing
     filters:
       and:
-        - file.inFolder("Canon/Equipment")
-        - kind == "Armour" || kind == "Clothing"
+        - 'file.inFolder("Canon/Equipment")'
+        - 'kind == "Armour" || kind == "Clothing"'
     groupBy:
       property: kind
       direction: ASC
@@ -66,8 +67,8 @@ views:
     name: Legends armour & clothing
     filters:
       and:
-        - file.inFolder("Legends/Equipment")
-        - kind == "Armour" || kind == "Clothing"
+        - 'file.inFolder("Legends/Equipment")'
+        - 'kind == "Armour" || kind == "Clothing"'
     groupBy:
       property: kind
       direction: ASC
@@ -86,7 +87,7 @@ views:
     name: Canon technology
     filters:
       and:
-        - file.inFolder("Canon/Equipment/Technology")
+        - 'file.inFolder("Canon/Equipment/Technology")'
     groupBy:
       property: type
       direction: ASC
@@ -104,7 +105,7 @@ views:
     name: Legends technology
     filters:
       and:
-        - file.inFolder("Legends/Equipment/Technology")
+        - 'file.inFolder("Legends/Equipment/Technology")'
     groupBy:
       property: type
       direction: ASC
